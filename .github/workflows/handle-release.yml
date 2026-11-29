@@ -17,7 +17,7 @@ jobs:
       pr: ${{ steps.release.outputs.pr }}
     steps:
       - uses: actions/checkout@v7
-      - uses: release-please-oss/release-please-action@v6
+      - uses: release-please-oss/release-please-action@v7.0.0
         id: release
         with:
           release-type: simple
